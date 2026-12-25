@@ -1,5 +1,4 @@
-import Evidence0
-
+import Certificate21
 namespace ProofChain
 open PrimeRun
 theorem prime19 : Nat.Prime 19 := by decide +kernel
